@@ -1,0 +1,17 @@
+s36o\automatic_app.o: ..\APP\App_Common\automatic_app.c
+s36o\automatic_app.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\automatic_app.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\automatic_app.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\automatic_app.o: ../Driv_Common/sensor_drv.h
+s36o\automatic_app.o: ../Driv_Common/actuator_drv.h
+s36o\automatic_app.o: ../APP/App_Hmi/hmi_mode.h
+s36o\automatic_app.o: ..\APP\App_Common\threshold_control.h
+s36o\automatic_app.o: ..\APP\App_Common\automatic_app.h
+s36o\automatic_app.o: ..\APP\App_Common\alarm_app.h
+s36o\automatic_app.o: ../APP/App_Hmi/hmi_app.h
+s36o\automatic_app.o: ../APP/App_Wifi/wifi_at.h
+s36o\automatic_app.o: ../APP/App_Hmi/hmi_settings.h
+s36o\automatic_app.o: ../Driv_Common/oled_drv.h
+s36o\automatic_app.o: ../APP/App_Wifi/wifi_mqtt.h
+s36o\automatic_app.o: ../APP/App_Wifi/wifi_app.h
+s36o\automatic_app.o: ../Driv_Common/system_time.h

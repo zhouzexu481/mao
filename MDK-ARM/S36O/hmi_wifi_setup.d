@@ -1,0 +1,10 @@
+s36o\hmi_wifi_setup.o: ..\APP\App_Hmi\hmi_wifi_setup.c
+s36o\hmi_wifi_setup.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\hmi_wifi_setup.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\hmi_wifi_setup.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\hmi_wifi_setup.o: ../Driv_Common/oled_drv.h
+s36o\hmi_wifi_setup.o: ../Driv_Common/system_time.h
+s36o\hmi_wifi_setup.o: ../Driv_Common/actuator_drv.h
+s36o\hmi_wifi_setup.o: ..\APP\App_Hmi\hmi_app.h
+s36o\hmi_wifi_setup.o: ../APP/App_Wifi/wifi_at.h
+s36o\hmi_wifi_setup.o: ..\APP\App_Hmi\hmi_wifi_setup.h

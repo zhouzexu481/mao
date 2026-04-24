@@ -1,0 +1,10 @@
+s36o\cjson.o: ..\sJSON\cJSON.c
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+s36o\cjson.o: ..\sJSON\cJSON.h
+s36o\cjson.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h

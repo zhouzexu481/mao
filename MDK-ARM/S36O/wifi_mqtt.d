@@ -1,0 +1,12 @@
+s36o\wifi_mqtt.o: ..\APP\App_Wifi\wifi_mqtt.c
+s36o\wifi_mqtt.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\wifi_mqtt.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+s36o\wifi_mqtt.o: ..\APP\App_Wifi\wifi_at.h
+s36o\wifi_mqtt.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\wifi_mqtt.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\wifi_mqtt.o: ..\APP\App_Wifi\wifi_mqtt.h
+s36o\wifi_mqtt.o: ../Driv_Common/actuator_drv.h
+s36o\wifi_mqtt.o: ../APP/App_Common/threshold_control.h
+s36o\wifi_mqtt.o: ../Driv_Common/sensor_drv.h
+s36o\wifi_mqtt.o: ../APP/App_Hmi/hmi_mode.h
+s36o\wifi_mqtt.o: ../Driv_Common/delay.h

@@ -1,0 +1,16 @@
+s36o\hmi_sensor_display.o: ..\APP\App_Hmi\hmi_sensor_display.c
+s36o\hmi_sensor_display.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\hmi_sensor_display.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\hmi_sensor_display.o: ../Driv_Common/oled_drv.h
+s36o\hmi_sensor_display.o: ../Driv_Common/oled_font_drv.h
+s36o\hmi_sensor_display.o: ../Driv_Common/key_drv.h
+s36o\hmi_sensor_display.o: ../Driv_Common/sensor_drv.h
+s36o\hmi_sensor_display.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\hmi_sensor_display.o: ../Driv_Common/actuator_drv.h
+s36o\hmi_sensor_display.o: ..\APP\App_Hmi\hmi_mode.h
+s36o\hmi_sensor_display.o: ../APP/App_Common/alarm_app.h
+s36o\hmi_sensor_display.o: ../APP/App_Wifi/wifi_mqtt.h
+s36o\hmi_sensor_display.o: ../APP/App_Wifi/wifi_at.h
+s36o\hmi_sensor_display.o: ../APP/App_Wifi/wifi_app.h
+s36o\hmi_sensor_display.o: ../APP/App_Common/automatic_app.h
+s36o\hmi_sensor_display.o: ../APP/App_Wifi/wifi_mqtt_parser.h

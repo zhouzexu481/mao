@@ -1,0 +1,14 @@
+s36o\hmi_settings.o: ..\APP\App_Hmi\hmi_settings.c
+s36o\hmi_settings.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\hmi_settings.o: ../APP/App_Hmi/hmi_settings.h
+s36o\hmi_settings.o: ../Driv_Common/oled_drv.h
+s36o\hmi_settings.o: ../Driv_Common/key_drv.h
+s36o\hmi_settings.o: ../APP/App_Common/threshold_control.h
+s36o\hmi_settings.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\hmi_settings.o: ..\APP\App_Hmi\hmi_settings_manual_control.h
+s36o\hmi_settings.o: ..\APP\App_Hmi\hmi_settings_threshold.h
+s36o\hmi_settings.o: ..\APP\App_Hmi\hmi_settings_alarm.h
+s36o\hmi_settings.o: ../APP/App_Wifi/wifi_mqtt.h
+s36o\hmi_settings.o: ../APP/App_Wifi/wifi_at.h
+s36o\hmi_settings.o: ../APP/App_Wifi/wifi_app.h
+s36o\hmi_settings.o: ../APP/App_Wifi/wifi_mqtt_parser.h

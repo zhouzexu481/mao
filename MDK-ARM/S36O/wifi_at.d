@@ -1,0 +1,9 @@
+s36o\wifi_at.o: ..\APP\App_Wifi\wifi_at.c
+s36o\wifi_at.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\wifi_at.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\wifi_at.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\wifi_at.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+s36o\wifi_at.o: ../Driv_Common/delay.h
+s36o\wifi_at.o: ../Driv_Common/system_time.h
+s36o\wifi_at.o: ../Driv_Common/wifi_drv.h
+s36o\wifi_at.o: ..\APP\App_Wifi\wifi_at.h

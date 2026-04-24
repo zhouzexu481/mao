@@ -1,0 +1,17 @@
+s36o\wifi_mqtt_parser.o: ..\APP\App_Wifi\wifi_mqtt_parser.c
+s36o\wifi_mqtt_parser.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+s36o\wifi_mqtt_parser.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+s36o\wifi_mqtt_parser.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+s36o\wifi_mqtt_parser.o: ..\APP\App_Wifi\wifi_mqtt.h
+s36o\wifi_mqtt_parser.o: ..\APP\App_Wifi\wifi_at.h
+s36o\wifi_mqtt_parser.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+s36o\wifi_mqtt_parser.o: ../Driv_Common/wifi_drv.h
+s36o\wifi_mqtt_parser.o: ../sJSON/cJSON.h
+s36o\wifi_mqtt_parser.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+s36o\wifi_mqtt_parser.o: ../Driv_Common/actuator_drv.h
+s36o\wifi_mqtt_parser.o: ../APP/App_Common/threshold_control.h
+s36o\wifi_mqtt_parser.o: ../APP/App_Hmi/hmi_mode.h
+s36o\wifi_mqtt_parser.o: ../Driv_Common/delay.h
+s36o\wifi_mqtt_parser.o: ../APP/App_Common/alarm_app.h
+s36o\wifi_mqtt_parser.o: ../APP/App_Common/automatic_app.h
+s36o\wifi_mqtt_parser.o: ..\APP\App_Wifi\wifi_app.h
